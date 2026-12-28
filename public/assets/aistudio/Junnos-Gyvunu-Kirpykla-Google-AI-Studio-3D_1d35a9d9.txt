@@ -1,0 +1,72 @@
+JUNNOS GYVŪNŲ KIRPYKLA | GOOGLE AI STUDIO PROMPTAS
+
+Sukurk pilnai veikiančią, išskirtinio dizaino Junnos gyvūnų kirpyklos Alytuje interneto svetainę. Sukurk visus projekto failus ir veikiančią peržiūrą. Svetainė bus naudojama kaip profesionalaus esamos veiklos pristatymo ir atnaujinimo demonstracija. Visa vartotojui matoma informacija turi būti taisyklinga lietuvių kalba.
+
+1. VERSLAS IR TIKSLAS
+Pavadinimas – Junnos gyvūnų kirpykla
+Miestas – Alytus, Lietuva
+Telefonas – +370 679 06812
+Facebook – https://www.facebook.com/junasunukirpeja
+Užsakovo pateiktas įvertinimas – 4,8 iš 5, 65 atsiliepimai. Šiuos skaičius laikyk redaguojamais ir prieš viešinimą paprašyk patvirtinti šaltinį bei aktualumą.
+Pagrindiniai veiksmai – paskambinti, parašyti per Facebook ir pateikti vizito užklausą.
+Tikslus adresas, darbo laikas ir kainos nepateikti. Jų neišgalvok. Rodyk „Dėl vizito laiko susisiekite telefonu“. Žemėlapyje pateik nuorodą į paiešką pagal kirpyklos pavadinimą ir Alytų, nenaudok išgalvotų koordinačių.
+Nekurk išgalvotų klientų atsiliepimų, sertifikatų, darbo stažo ar garantijų. Visus verslo duomenis laikyk src/data/businessData.ts faile.
+
+2. DIZAINO KRYPTIS
+Sukurk šiltą, jaukią, aukštos kokybės augintinių grožio salono estetiką. Naudok švelnią kreminę #F8F3EA, šiltą baltą #FFFCF7, šalavijo žalią #879C86, terakotos #B76E54 ir tamsią #302D29 tekstui. Spalvas valdyk CSS kintamaisiais. Kontrastas turi būti pakankamas skaitymui.
+Didelės redakcinio stiliaus antraštės, subtilus serif šriftas antraštėms ir lengvai skaitomas sans-serif tekstui. Tvarkingi tarpai, apvalintos kortelės, subtilios linijos, išraiškingos nuotraukos ir saikinga animacija. Venk vaikiškų lipdukų, perkrautų gradientų ir vienodų šabloninių blokų.
+Sukurk originalų logotipo ženklą iš subtilaus letenėlės ir augintinio profilio motyvo. Naudok aiškų SVG, išsaugok public/favicon.svg ir naudok tą patį ženklą antraštėje. Tai demonstracinis logotipas, lengvai pakeičiamas tikruoju.
+
+3. PUSLAPIO STRUKTŪRA
+Viršutinė navigacija – logotipas, Pradžia, Paslaugos, Apie mus, Galerija, DUK, Kontaktai ir ryškus mygtukas „Registruotis“. Mobiliajame ekrane naudok veikiančią meniu išskleidimo funkciją.
+Pirmasis ekranas – didelė autentiškai atrodanti šuns priežiūros nuotrauka, švelnus apšvietimas, antraštė „Rūpestinga augintinių priežiūra Alytuje“, trumpas aprašymas ir mygtukai „Registruotis vizitui“ bei „Skambinti“. Jei rodai įvertinimą, naudok tik pateiktus skaičius ir aiškiai nurodyk, kad jie tikrintini prieš viešinimą.
+Paslaugos – vizualios kortelės su aprašymais. Kaip siūlomą katalogą paruošk šunų kirpimą, maudymą ir džiovinimą, iššukavimą, higieninę priežiūrą ir nagų trumpinimą. Kačių priežiūrą pateik kaip atskirai patvirtinamą paslaugą. Katalogą ir paslaugų aprašymus pažymėk kaip tikrintinus su savininku. Kiekvienoje kortelėje veikia mygtukas „Pasiteirauti“, parenkantis paslaugą užklausos formoje.
+Apie kirpyklą – empatiškas tekstas apie dėmesingą bendravimą su augintiniu, ramų tempą ir individualų kailio priežiūros pasirinkimą. Neišgalvok darbuotojų vardų, kvalifikacijų ar konkrečių pažadų.
+Vizito eiga – trys žingsniai „Susisiekite“, „Aptarkime augintinio poreikius“, „Atvykite sutartu laiku“.
+Galerija – tvarkingas nuotraukų tinklelis su didinamu vaizdu, rodyklėmis ir uždarymu Escape klavišu. Demonstracinius vaizdus pažymėk projekto duomenyse kaip iliustracinius, kad juos būtų galima pakeisti tikromis savininko nuotraukomis. Nekurk netikrų prieš ir po porų.
+DUK – kaip registruotis, kaip pasiruošti vizitui, nuo ko priklauso kaina ir trukmė, ką pasakyti apie jautrų augintinį. Atsakymai trumpi ir atsargūs, kainos ir trukmė derinamos individualiai.
+Kontaktai – telefono nuoroda tel:+37067906812, Facebook mygtukas, Alytus ir nuoroda į Google Maps paiešką. Poraštėje pakartok kontaktus ir navigaciją.
+
+4. TIKRAS INTERAKTYVUS 3D
+Naudok Three.js arba @react-three/fiber ir, jei reikia, @react-three/drei. Sukurk originalų stilizuotą trimatį šuniuką ant švelnios apvalios platformos. Modelį sudaryk iš 3D geometrijų arba naudok vietinį, teisėtai naudojamą GLB failą. Atskirai modeliuok galvą, ausis, snukutį, kūną, letenas ir uodegą. Pasirūpink apšvietimu, šešėliais, proporcijomis ir harmoningomis medžiagomis.
+3D scena turi veikti naršyklėje. Leisk pasukti modelį tempiant pele arba pirštu, ribok priartinimą, pridėk mygtuką „Atkurti vaizdą“. Subtiliai judink uodegą ir ausis. 3D komponentas gali būti hero sekcijos šone arba atskiroje interaktyvioje dalyje, išlaikant aiškų pagrindinį kvietimą registruotis.
+Papildomai sukurk interaktyvų kailio priežiūros pasirinkimą „Trumpas“, „Ilgas“, „Tankus“. Pasirinkus keisk 3D modelio kailio vizualinį stilių arba aiškiai atskirtą 3D demonstracinį pavyzdį ir rodyk bendrą priežiūros informaciją. Tai edukacinė vizualizacija, be medicininės diagnostikos.
+3D sceną įkelk dinamiškai, kai ji reikalinga. Jei WebGL nepalaikomas, rodyk gražią statinę iliustraciją. Gerbk prefers-reduced-motion, sustabdyk animaciją kai scena nematoma ir sumažink grafikos apkrovą mobiliuosiuose. Venk išorinių modelių URL, kurių veikimas neužtikrintas.
+
+5. REGISTRACIJOS UŽKLAUSA
+Sukurk prieinamą modalinę formą. Laukai – vardas, telefono numeris, augintinio rūšis, norima paslauga, pageidaujama diena, neprivaloma žinutė. Pažymėk privalomus laukus, tikrink telefono formatą ir pateik aiškias lietuviškas klaidas. Nenaudok netikro laisvų laikų kalendoriaus.
+Jei nėra serverio, suformuok paruoštą SMS žinutę į nurodytą telefono numerį ir pasiūlyk atidaryti įrenginio žinučių programą. Prieš atidarant leisk peržiūrėti tekstą ir jį nukopijuoti. Aiškiai parašyk, kad vizitas patvirtinamas kirpyklai susisiekus. Nerodyk sėkmės pranešimo apie išsiųstą užklausą, jei išsiuntimo negali patikrinti.
+Uždarant modalą grąžink fokusą į jį atidariusį mygtuką. Palaikyk Escape, klaviatūros navigaciją ir ekrano skaitytuvų etiketes. Asmens duomenų nesaugok localStorage ir nesiųsk trečiosioms šalims be aiškaus vartotojo veiksmo.
+
+6. NUOTRAUKOS IR IŠTEKLIAI
+Naudok profesionaliai atrodančias augintinių priežiūros nuotraukas, kurių naudojimo teisės leidžia demonstraciją. Pirmenybę teik vietiniams assets failams. Jei naudojami išoriniai vaizdai, numatyk patikimą atsarginį vaizdą ir aiškias pakeitimo instrukcijas. Nepriskirk iliustracinių nuotraukų tikrajam salonui. Naudok aprašomuosius alt tekstus, nustatyk vaizdų matmenis ir lazy loading žemiau pirmojo ekrano.
+
+7. MOBILIOJI VERSIJA IR PRIEINAMUMAS
+Patikrink 360, 390, 768 ir 1440 px pločius. Venk horizontalaus slinkimo. Telefone rodyk kompaktišką fiksuotą juostą „Skambinti“ ir „Registruotis“, kuri neuždengia turinio. Mygtukai turi būti patogūs liesti. Naudok semantinį HTML, vieną H1, aiškią antraščių hierarchiją, matomą klaviatūros fokusą ir pakankamą kontrastą.
+Sklandus perėjimas prie sekcijų turi gerbti sumažinto judesio nustatymą. Visos nuorodos ir valdikliai turi veikti.
+
+8. SEO IR GREITIS
+Sukurk lietuvišką title ir meta description apie gyvūnų kirpyklą Alytuje. Naudok lang=lt, Open Graph pagrindus ir favicon. Struktūrinius duomenis pridėk tik iš patvirtintų duomenų, be išgalvoto adreso, darbo laiko ar atsiliepimų. Nenaudok netikrų įvertinimų struktūriniuose duomenyse.
+Optimizuok nuotraukas, naudok dinaminį 3D importą ir venk sunkių animacijų visame puslapyje.
+
+9. TECHNINĖ STRUKTŪRA
+Naudok React, TypeScript ir Vite. Sukurk aiškius komponentus Header, Hero, ServicesSection, AboutSection, GroomingScene, Gallery, FAQ, BookingModal, ContactSection ir Footer. Verslo duomenis laikyk vienoje vietoje.
+Sukurk package.json su veikiančiomis komandomis dev, build ir preview. Naudok npm ir sugeneruok suderintą package-lock.json, jei aplinka leidžia. Nepridėk bun.lock. Suderink Vite ir esbuild priklausomybes, kad npm install ir npm run build veiktų švariame projekte.
+Failų struktūroje turi būti index.html, src/main.tsx, src/App.tsx, CSS, komponentai, public/favicon.svg, package.json, package-lock.json, vite.config.ts, tsconfig.json, .gitignore ir wrangler.jsonc. Į .gitignore įtrauk node_modules, dist, .env ir .env.local. Slaptų raktų į kliento kodą nedėk.
+
+10. CLOUDFLARE WORKERS
+Paruošk statinės Vite svetainės publikavimą per Cloudflare Workers. Vite build turi generuoti dist/index.html ir dist/assets. Projekto šaknyje sukurk wrangler.jsonc su šia konfigūracija
+{
+  "name": "junna-gyvunu-kirpykla",
+  "compatibility_date": "2025-01-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
+Cloudflare Builds nustatymams naudok Build command: npm run build, Deploy command: npx wrangler deploy, Root directory: /. Jei reikia, į devDependencies įtrauk suderinamą wrangler versiją. Build žingsnis turi įvykti prieš deploy. Į GitHub nekelk node_modules ar dist. README faile aprašyk vietinį paleidimą ir Cloudflare nustatymus.
+
+11. GALUTINIS PATIKRINIMAS
+Paleisk npm run build, jei aplinka leidžia, ir ištaisyk klaidas. Patikrink, ar index.html nurodo egzistuojantį src/main.tsx, ar visi importai atitinka raidžių dydį, ar nuotraukos ir favicon pasiekiami. Patikrink 3D pasukimą, atsarginį vaizdą, mobilųjį meniu, galeriją, DUK ir registracijos formą. Jei patikrinimo negali atlikti, aiškiai tai nurodyk.
+Išlaikyk vientisą, profesionalų dizainą. Pateik visą veikiantį projektą su failais. Prieš realų viešinimą reikia savininko patvirtinimo dėl kontaktų, paslaugų, darbo laiko, adreso, įvertinimo ir nuotraukų.
+

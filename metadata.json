@@ -1,0 +1,6 @@
+{
+  "name": "Junnos gyvūnų kirpykla",
+  "description": "Rūpestinga augintinių priežiūra Alytuje – šunų kirpimas, maudymas, iššukavimas, higieninė priežiūra ir interaktyvus 3D kailio priežiūros gidas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
